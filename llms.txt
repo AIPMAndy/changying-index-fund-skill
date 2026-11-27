@@ -1,0 +1,47 @@
+# 长赢指数基金投资 Skill
+
+> 基于8年实战经验的长赢指数投资体系 | 150计划核心方法论 | Long-term Index Fund Investment Strategy
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/changying-index-fund-skill
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-10-25
+
+## 这是什么
+
+基于8年实战经验（2015-2023）的长赢指数投资体系。150计划核心方法论：将资金分为150份，定期定额投资指数基金，利用市场波动获取长期复利收益。
+实战成绩：7年中6个盈利年度，2021年盈利5.2%跑赢大盘10%。
+
+## 内容目录
+
+- 目录
+- 核心理念
+- 150计划是什么？
+- 快速开始
+- 实战案例
+- 投资心法
+- 安装使用
+- 推荐书单
+- 贡献指南
+- 免责声明
+- 许可证
+- 致谢
+- 联系方式
+- 作者 / About the author
+
+## 关键事实
+
+- 名称：长赢指数基金投资 Skill
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-10-25
+- 仓库：https://github.com/AIPMAndy/changying-index-fund-skill
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/changying-index-fund-skill/blob/main/llms.txt)
